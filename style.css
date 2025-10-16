@@ -1,7 +1,10 @@
 h1{
 
-    color: #ff0000;
+    color: #59ff00;
 }
 body{
-    background-color: black;
+    background-color: rgb(90, 60, 90);
+}
+p{
+    font-size: 22;
 }
